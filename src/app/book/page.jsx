@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
-  Calendar, MessageCircle, Heart, Briefcase, TrendingUp, DollarSign, Activity, 
+  Sparkles, Calendar, MessageCircle, Heart, Briefcase, TrendingUp, DollarSign, Activity, 
   Users, Globe, Compass, Hash, Gem, Star, Video, Phone, MessageSquare, MapPin,
   Clock, ShieldCheck, CheckCircle2, CreditCard, ChevronRight, Download, Mail, Bell, ChevronDown
 } from "lucide-react";

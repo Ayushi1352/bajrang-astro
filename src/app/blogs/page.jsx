@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { 
   Sparkles, Search, Mic, BookOpen, Clock, Heart, 
   Bookmark, ArrowRight, Play, Calendar, MessageCircle, Star, Compass, Flame, Hash, Mail
