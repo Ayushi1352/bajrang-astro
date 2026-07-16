@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg-primary: #050816;
+  --color-brand-bg-secondary: #0F172A;
+  --color-brand-card: rgba(17, 24, 39, 0.65);
+  --color-brand-accent-purple: #6D28D9;
+  --color-brand-accent-gold: #D4AF37;
+  --color-brand-text-primary: #FFFFFF;
+  --color-brand-text-secondary: #CBD5E1;
+  --color-brand-border: rgba(255, 255, 255, 0.08);
+
+  --font-heading: var(--font-cinzel), serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-bg-primary);
+  color: var(--color-brand-text-primary);
+  font-family: var(--font-body);
+}
+
+/* Custom Utilities */
+.text-gradient-gold {
+  background: linear-gradient(to right, #FDE047, #D4AF37, #B48608);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-gold {
+  background: linear-gradient(to right, #D4AF37, #B48608);
+}
+
+.glass-panel {
+  background: rgba(17, 24, 39, 0.65);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--color-brand-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
